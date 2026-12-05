@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<title>GLP Tennessee — Weight-loss care from a Tennessee doctor</title>
+<meta name="description" content="A $99/month membership with a Tennessee-licensed physician. Video visits, and if medication is right for you, a prescription sent to your own pharmacy. When clinically appropriate. Tennessee residents 18+.">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://www.glptennessee.com/start">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GLP Tennessee">
+<meta property="og:url" content="https://www.glptennessee.com/start">
+<meta property="og:title" content="GLP Tennessee — Weight-loss care from a Tennessee doctor">
+<meta property="og:description" content="Video visits with a Tennessee-licensed physician. Your prescription, if appropriate, goes to the pharmacy you choose. Tennessee residents 18+.">
+<meta property="og:locale" content="en_US">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<!-- Ad landing page (Meta traffic). Kept free of medication names by design: no drug,
+     brand or drug-class names in copy, metadata or images. No tracking pixel on purpose. -->
+<style>
+  :root{
+    --bg:#F7F4EF;
+    --card:#FFFFFF;
+    --ink:#141821;
+    --muted:#5E6472;
+    --line:#E6E1D8;
+    --crimson:#B5182B;
+    --crimson-deep:#8E1222;
+    --navy:#0F1E3D;
+    --blush:#F7E4E1;
+    --mist:#E3E9F3;
+    --sand:#EFE7DA;
+    --sans:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;
+    --r-lg:28px;
+    --r-md:20px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:80px}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+  body{font-family:var(--sans);color:var(--ink);background:var(--bg);font-size:1.0625rem;line-height:1.6;-webkit-font-smoothing:antialiased}
+  img,svg{display:block}
+  a{color:inherit}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+
+  /* ---------- buttons: pills ---------- */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:var(--sans);font-weight:700;font-size:1rem;text-decoration:none;border:1.5px solid transparent;cursor:pointer;border-radius:999px;padding:15px 30px;line-height:1.2;transition:background-color .15s ease,color .15s ease,border-color .15s ease}
+  .btn-dark,.btn-crimson{background:var(--ink);color:#fff}
+  .btn-dark:hover,.btn-crimson:hover{background:var(--crimson)}
+  .btn-light{background:#fff;color:var(--ink)}
+  .btn-light:hover{background:var(--blush)}
+  .btn-outline{background:transparent;color:var(--ink);border-color:var(--ink)}
+  .btn-outline:hover{background:var(--ink);color:#fff}
+  .btn-sm{padding:10px 20px;font-size:.92rem}
+  :focus-visible{outline:3px solid var(--crimson);outline-offset:3px}
+
+  /* ---------- top bar + nav ---------- */
+  .strip{background:var(--ink);color:#D9DCE3;font-size:.84rem;text-align:center;padding:9px 16px}
+  .strip strong{color:#fff;font-weight:700}
+  nav{position:sticky;top:0;z-index:50;background:rgba(247,244,239,.92);backdrop-filter:saturate(1.4) blur(10px)}
+  .nav-inner{display:flex;align-items:center;gap:28px;padding:14px 24px;max-width:1200px;margin:0 auto}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+  .brand .mark{width:32px;height:32px}
+  .brand .word{font-weight:800;font-size:1.15rem;letter-spacing:-.02em;line-height:1}
+  .nav-links{display:flex;gap:26px;margin-left:auto;align-items:center}
+  .nav-links a:not(.btn){text-decoration:none;font-size:.95rem;font-weight:600;color:var(--muted)}
+  .nav-links a:not(.btn):hover{color:var(--ink)}
+  @media(max-width:880px){.nav-links a:not(.btn){display:none}}
+
+  /* ---------- hero ---------- */
+  .hero{padding:28px 0 72px}
+  .hero-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:48px;align-items:center}
+  .pill-tag{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 14px 7px 8px;font-size:.88rem;font-weight:600;margin-bottom:26px}
+  .pill-tag img{width:22px;height:22px}
+  .hero h1{font-weight:700;font-size:clamp(2.6rem,5.6vw,4.4rem);line-height:1.02;letter-spacing:-.045em;margin-bottom:22px;text-wrap:balance}
+  .hero .lede{font-size:clamp(1.08rem,1.5vw,1.22rem);color:var(--muted);max-width:30em;margin-bottom:32px}
+  .cta-row{display:flex;gap:18px;flex-wrap:wrap;align-items:center}
+  .cta-row .price-note{font-size:.95rem;color:var(--muted)}
+  .cta-row .price-note b{color:var(--ink)}
+  .ticks{list-style:none;display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:34px}
+  .ticks li{display:flex;align-items:center;gap:8px;font-size:.93rem;font-weight:600}
+  .ticks li::before{content:"";width:20px;height:20px;border-radius:50%;flex:none;background:var(--crimson) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-6.5' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/20px no-repeat}
+  .hero .fine{margin-top:22px;font-size:.84rem;color:var(--muted);max-width:34em}
+
+  .hero-art{position:relative;border-radius:var(--r-lg);background:radial-gradient(120% 90% at 20% 15%,#fff 0,var(--mist) 45%,var(--blush) 100%);aspect-ratio:1/1.02;overflow:hidden}
+  .hero-art .halo{position:absolute;width:78%;height:78%;left:11%;top:11%;border-radius:50%;background:rgba(255,255,255,.55)}
+  @keyframes float-in{from{opacity:0;transform:translate(-50%,-44%) rotate(-24deg)}}
+  .float{position:absolute;background:#fff;border-radius:18px;box-shadow:0 18px 40px -18px rgba(15,30,61,.35);padding:14px 18px;display:flex;align-items:center;gap:12px;font-size:.88rem;line-height:1.35;max-width:260px}
+  .float b{display:block;font-size:.95rem}
+  .float img.face{width:46px;height:46px;border-radius:50%;object-fit:cover;object-position:50% 22%;flex:none}
+  .float .ic{width:40px;height:40px;border-radius:12px;background:var(--blush);display:grid;place-items:center;flex:none}
+  .float-a{left:6%;bottom:8%;top:auto}
+  .float-a + .float-b{bottom:27%;top:auto;right:5%}
+  @media(max-width:900px){.float-a + .float-b{display:none}}
+  .float-b{right:6%;bottom:8%}
+  .float-c{left:8%;bottom:26%;padding:10px 16px;font-weight:700}
+  @media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:36px}.hero-art{aspect-ratio:1/.95}.float{font-size:.82rem;padding:11px 14px;max-width:220px}.float-c{display:none}}
+
+  /* ---------- section rhythm ---------- */
+  section{padding:clamp(64px,8vw,104px) 0}
+  .sec-head{max-width:720px;margin-bottom:44px}
+  .sec-head.center{margin-left:auto;margin-right:auto;text-align:center}
+  .eyebrow{font-size:.95rem;font-weight:700;color:var(--crimson);margin-bottom:12px}
+  h2{font-weight:700;font-size:clamp(2rem,3.9vw,3.1rem);line-height:1.06;letter-spacing:-.04em;margin-bottom:16px;text-wrap:balance}
+  .sub{color:var(--muted);font-size:1.1rem}
+  .note{margin-top:24px;font-size:.88rem;color:var(--muted);max-width:52em}
+  .white{background:#fff}
+
+  /* ---------- treatments ---------- */
+  .treat-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+  .treat{background:#fff;border-radius:var(--r-lg);overflow:hidden;display:flex;flex-direction:column}
+  .treat-art{height:250px;position:relative;display:grid;place-items:center}
+  .treat-sema .treat-art{background:linear-gradient(160deg,#fff 0,var(--mist) 100%)}
+  .treat-tirz .treat-art{background:linear-gradient(160deg,#fff 0,var(--blush) 100%)}
+  .treat-art{overflow:hidden}
+  .treat-art svg{height:200px;width:auto;transform:rotate(-24deg);filter:drop-shadow(0 22px 22px rgba(15,30,61,.2))}
+  .treat-art .chip{position:absolute;left:20px;top:20px;background:#fff;border-radius:999px;padding:6px 14px;font-size:.82rem;font-weight:700;z-index:2}
+  .treat-body .chip{align-self:flex-start;border-radius:999px;padding:6px 14px;font-size:.82rem;font-weight:700;margin-bottom:18px}
+  .treat-tirz .chip{background:var(--blush)}
+  .treat-sema .chip{background:var(--mist)}
+  .treat-tirz{box-shadow:inset 0 6px 0 var(--crimson)}
+  .treat-sema{box-shadow:inset 0 6px 0 var(--navy)}
+  .treat-body{padding:30px 30px 32px;display:flex;flex-direction:column;flex:1}
+  .treat h3{font-size:1.75rem;font-weight:700;letter-spacing:-.03em;line-height:1.1}
+  .treat .alias{color:var(--muted);font-size:.95rem;margin:6px 0 22px}
+  .stat-row{display:flex;align-items:baseline;gap:12px;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:20px}
+  .stat-row .stat{font-size:2.4rem;font-weight:800;letter-spacing:-.04em;line-height:1;color:var(--crimson)}
+  .stat-row p{font-size:.88rem;color:var(--muted);line-height:1.4}
+  .treat ul{list-style:none;margin-bottom:28px;flex:1}
+  .treat li{position:relative;padding:6px 0 6px 28px;font-size:.97rem}
+  .treat li::before{content:"";position:absolute;left:0;top:10px;width:18px;height:18px;border-radius:50%;background:var(--ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-6.5' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/18px no-repeat}
+  .treat .btn{align-self:flex-start}
+  @media(max-width:820px){.treat-grid{grid-template-columns:1fr}.treat-art{height:200px}}
+
+  /* ---------- how it works ---------- */
+  .steps{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .step{background:#fff;border-radius:var(--r-md);padding:30px 28px 32px}
+  .step .num{width:44px;height:44px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-weight:800;margin-bottom:22px}
+  .step h3{font-size:1.22rem;font-weight:700;letter-spacing:-.02em;line-height:1.25;margin-bottom:10px}
+  .step p{color:var(--muted);font-size:.98rem}
+  @media(max-width:860px){.steps{grid-template-columns:1fr}}
+
+  /* ---------- membership / ledger ---------- */
+  .ledger{display:grid;grid-template-columns:1.1fr 1fr;gap:24px;align-items:stretch}
+  .mcard{background:var(--ink);color:#C8CDD8;border-radius:var(--r-lg);padding:38px 36px}
+  .mcard .top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:6px}
+  .mcard h3{color:#fff;font-size:1.35rem;font-weight:700;letter-spacing:-.02em}
+  .mcard .badge{background:var(--crimson);color:#fff;border-radius:999px;padding:5px 12px;font-size:.8rem;font-weight:700}
+  .amount{font-size:clamp(3.6rem,7vw,4.6rem);font-weight:800;color:#fff;letter-spacing:-.05em;line-height:1;margin:18px 0 4px}
+  .amount small{font-size:1rem;font-weight:600;letter-spacing:0;color:#C8CDD8;margin-left:4px}
+  .mcard .per{font-size:.95rem;margin-bottom:24px}
+  .mcard ul,.pcard ul{list-style:none}
+  .mcard li{position:relative;padding:11px 0 11px 30px;border-top:1px solid rgba(255,255,255,.12);font-size:.96rem}
+  .mcard li b{color:#fff;font-weight:600}
+  .mcard li::before{content:"";position:absolute;left:0;top:14px;width:18px;height:18px;border-radius:50%;background:var(--crimson) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-6.5' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/18px no-repeat}
+  .mcard .btn{margin-top:26px;width:100%}
+  .pcard{background:#fff;border-radius:var(--r-lg);padding:38px 36px;border:1px solid var(--line)}
+  .pcard h3{font-size:1.35rem;font-weight:700;letter-spacing:-.02em;margin-bottom:4px}
+  .pcard .tag{color:var(--muted);font-size:.95rem;font-weight:600;margin-bottom:18px}
+  .pcard li{padding:14px 0;border-top:1px solid var(--line);font-size:.96rem;color:var(--muted)}
+  .pcard li:first-child{border-top:none}
+  .pcard li b{color:var(--ink);font-weight:600}
+  @media(max-width:860px){.ledger{grid-template-columns:1fr}.mcard,.pcard{padding:30px 24px}}
+
+  /* ---------- comparison ---------- */
+  .compare{background:#fff;border-radius:var(--r-lg);overflow:hidden;border:1px solid var(--line)}
+  .compare table{width:100%;border-collapse:collapse;font-size:.97rem}
+  .compare th,.compare td{padding:18px 22px;text-align:left;border-top:1px solid var(--line);vertical-align:top}
+  .compare thead th{border-top:none;font-size:.92rem;font-weight:700;color:var(--muted);background:var(--bg)}
+  .compare thead th.us{color:#fff;background:var(--ink)}
+  .compare td.us{background:#FBF5F4;font-weight:600}
+  .compare tbody th{font-weight:600;width:30%}
+  .compare td.them{color:var(--muted)}
+  @media(max-width:640px){.compare th,.compare td{padding:14px 12px;font-size:.88rem}.compare tbody th{width:34%}}
+
+  /* ---------- doctor ---------- */
+  .doc-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center}
+  .doc-photo{border-radius:var(--r-lg);width:100%;height:auto;max-width:460px;background:var(--sand)}
+  .doc-grid p:not(.eyebrow){color:var(--muted);margin-bottom:16px;max-width:36em}
+  .doc-grid p:not(.eyebrow) b{color:var(--ink)}
+  .cred{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:26px}
+  .cred li{background:var(--bg);border-radius:16px;padding:16px 18px;font-size:.9rem;color:var(--muted);line-height:1.45}
+  .cred li b{display:block;color:var(--ink);font-weight:700;font-size:.97rem;margin-bottom:2px}
+  .doc-cap{font-size:.84rem;color:var(--muted);margin-top:14px}
+  @media(max-width:860px){.doc-grid{grid-template-columns:1fr;gap:36px}.doc-photo{max-width:340px}}
+  @media(max-width:520px){.cred{grid-template-columns:1fr}}
+
+  /* ---------- qualify ---------- */
+  .qlist{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .qlist li{background:#fff;border-radius:var(--r-md);padding:22px 22px 22px 60px;position:relative;font-size:.97rem;color:var(--muted)}
+  .qlist li b{color:var(--ink);font-weight:700}
+  .qlist li::before{content:"";position:absolute;left:20px;top:22px;width:26px;height:26px;border-radius:50%;background:var(--crimson) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-6.5' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/26px no-repeat}
+  .qualify .cta{margin-top:36px}
+  @media(max-width:900px){.qlist{grid-template-columns:1fr 1fr}}
+  @media(max-width:600px){.qlist{grid-template-columns:1fr}}
+
+  /* ---------- faq ---------- */
+  .faq-list{max-width:820px;margin:0 auto}
+  .faq details{background:var(--bg);border-radius:18px;margin-bottom:12px;padding:0 24px}
+  .faq summary{cursor:pointer;padding:22px 40px 22px 0;font-weight:700;font-size:1.05rem;list-style:none;position:relative}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"";position:absolute;right:4px;top:50%;width:26px;height:26px;margin-top:-13px;border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 5v10M5 10h10' stroke='%23141821' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center/16px no-repeat;transition:transform .2s ease}
+  .faq details[open] summary::after{transform:rotate(45deg)}
+  .faq .a{padding:0 0 24px;color:var(--muted);max-width:42em}
+  .faq .a a{color:var(--crimson);font-weight:600}
+  .faq .a p+p{margin-top:12px}
+  .faq-more{text-align:center;margin-top:24px;color:var(--muted)}
+  .faq-more a{color:var(--ink);font-weight:700}
+
+  /* ---------- closing CTA ---------- */
+  .closer{padding:0 0 clamp(64px,8vw,104px)}
+  .closer-card{background:var(--crimson);color:#fff;border-radius:var(--r-lg);padding:clamp(40px,6vw,72px);display:grid;grid-template-columns:1fr auto;gap:32px;align-items:center;position:relative;overflow:hidden}
+  .closer-card h2{margin-bottom:10px;max-width:16ch}
+  .closer-card p{color:#FBDDE0;max-width:32em}
+  .closer-card .mark{position:absolute;right:-90px;bottom:-110px;width:320px;height:320px;opacity:.18}
+  .closer-card .btn{position:relative}
+  @media(max-width:760px){.closer-card{grid-template-columns:1fr}}
+
+  /* ---------- footer ---------- */
+  footer{background:var(--ink);color:#9AA1AF;padding:64px 0 48px;font-size:.9rem}
+  footer .cols{display:grid;grid-template-columns:1.4fr 1fr;gap:56px;margin-bottom:44px}
+  footer .fbrand{display:flex;align-items:center;gap:10px;margin-bottom:18px}
+  footer .fbrand .word{font-weight:800;font-size:1.1rem;color:#fff;letter-spacing:-.02em}
+  footer a{color:#D9DCE3}
+  footer .legal-links{display:flex;gap:22px;flex-wrap:wrap;margin-bottom:26px}
+  footer .legal-links a{color:#fff;font-weight:600;text-decoration:none}
+  footer .legal-links a:hover{text-decoration:underline}
+  footer .disc{line-height:1.7;border-top:1px solid #2A303D;padding-top:26px;font-size:.84rem}
+  footer .disc p+p{margin-top:10px}
+  @media(max-width:760px){footer .cols{grid-template-columns:1fr;gap:30px}}
+
+  /* ---------- mobile sticky CTA ---------- */
+  .mobile-cta{display:none}
+  @media(max-width:720px){
+    .mobile-cta{display:flex;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:60;gap:12px;align-items:center;justify-content:space-between;background:#fff;border-radius:999px;padding:8px 8px 8px 22px;box-shadow:0 14px 34px -10px rgba(15,30,61,.4)}
+    .mobile-cta p{font-size:.82rem;line-height:1.25;color:var(--muted)}
+    .mobile-cta p b{display:block;color:var(--ink);font-size:.98rem}
+    .mobile-cta .btn{padding:12px 20px;font-size:.95rem}
+    .nav-links .btn{display:none}
+    body{padding-bottom:88px}
+  }
+
+  /* ---------- eligibility modal ---------- */
+  .modal-back{display:none;position:fixed;inset:0;background:rgba(20,24,33,.6);backdrop-filter:blur(3px);z-index:100;overflow-y:auto;padding:32px 16px}
+  .modal-back.open{display:block;animation:fade .2s ease}
+  .modal-back.open .modal{animation:rise .25s cubic-bezier(.2,.7,.2,1)}
+  @keyframes fade{from{opacity:0}}
+  @keyframes rise{from{opacity:0;transform:translateY(14px)}}
+  .modal{background:#fff;max-width:560px;margin:4vh auto;border-radius:24px;padding:40px 36px;position:relative}
+  .modal h3{font-size:1.7rem;font-weight:700;letter-spacing:-.03em;margin-bottom:8px}
+  .modal .mnote{font-size:.88rem;color:var(--muted);margin-bottom:26px}
+  .modal .close{position:absolute;top:16px;right:16px;background:var(--bg);border:none;width:36px;height:36px;border-radius:50%;font-size:1.4rem;color:var(--ink);cursor:pointer;line-height:1}
+  .q{margin-bottom:22px}
+  .q label.ql{display:block;font-weight:700;margin-bottom:10px;font-size:.98rem}
+  .optrow{display:flex;gap:10px;flex-wrap:wrap}
+  .opt{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:10px 22px;font-size:.95rem;cursor:pointer;font-weight:600;color:var(--ink);font-family:var(--sans);transition:border-color .15s ease}
+  .opt:hover{border-color:var(--ink)}
+  .opt.sel{border-color:var(--ink);background:var(--ink);color:#fff}
+  .bmirow{display:flex;gap:10px;flex-wrap:wrap}
+  .bmirow input{width:86px;padding:11px 14px;border:1.5px solid var(--line);border-radius:14px;font-size:1rem;font-family:var(--sans);background:#fff}
+  .bmirow input:focus{border-color:var(--ink);outline:none}
+  .bmirow .unit{align-self:center;font-size:.9rem;color:var(--muted)}
+  .bmi-out{margin-top:10px;font-size:.95rem;font-weight:700}
+  .verdict{margin-top:8px;padding:18px 20px;border-radius:16px;font-size:.95rem;display:none}
+  .verdict.show{display:block}
+  .verdict.go{background:#EAF4EC;color:#1E4D2B}
+  .verdict.stop{background:#FBECEA;color:var(--crimson-deep)}
+  .verdict.talk{background:var(--mist);color:var(--ink)}
+  .modal .btn{width:100%;margin-top:6px}
+  .modal .btn[disabled],.modal .btn[aria-disabled="true"]{opacity:.35;cursor:not-allowed;pointer-events:none}
+  .pay-step{margin-top:18px;padding-top:18px;border-top:1px solid var(--line)}
+  .pay-note{font-size:.93rem;margin-bottom:10px}
+  .modal .btn[disabled]:hover{background:var(--ink)}
+
+  /* ---------- photography ---------- */
+  .hero-art{background:var(--sand)}
+  .hero-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;animation:fade-in .9s ease both}
+  @keyframes fade-in{from{opacity:0}}
+  .float .ic img{width:22px;height:22px}
+  .treat-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .treat-sema .treat-art img{transform:scaleX(-1);filter:hue-rotate(-150deg) saturate(.55) brightness(1.04)}
+  .how-photo{margin:0 0 24px;border-radius:var(--r-lg);overflow:hidden;position:relative}
+  .how-photo img{width:100%;height:auto;max-height:520px;object-fit:cover;object-position:50% 40%}
+  .how-photo figcaption{position:absolute;left:20px;bottom:20px;background:#fff;border-radius:999px;padding:9px 18px;font-size:.9rem;font-weight:700}
+  .closer-photo{background:linear-gradient(90deg,rgba(20,24,33,.82) 0,rgba(20,24,33,.55) 55%,rgba(20,24,33,.15) 100%),url(/img/smokies.webp) center 35%/cover}
+  .closer-photo p{color:#E6E8EE}
+  .closer-photo .mark{display:none}
+</style></head>
+<body>
+
+<div class="strip">For <strong>Tennessee residents 18+</strong>, from Memphis to Mountain City.</div>
+
+<nav aria-label="Main">
+  <div class="nav-inner">
+    <a class="brand" href="#top">
+      <img class="mark" src="/logo.svg" width="32" height="32" alt="">
+      <span class="word">GLP Tennessee</span>
+    </a>
+    <div class="nav-links">
+      <a href="#how">How it works</a>
+      <a href="#ledger">Pricing</a>
+      <a href="#physician">Your doctor</a>
+      <a href="#faq">FAQ</a>
+      <a href="#" class="btn btn-dark btn-sm" onclick="openElig(event)">Check if I qualify</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="pill-tag"><img src="/logo.svg" width="22" height="22" alt="">Physician-led weight-loss care</p>
+      <h1>A Tennessee doctor for your weight-loss care.</h1>
+      <p class="lede">Meet Dr. Merrick by secure video. If prescription medication is right for you, he sends it to the pharmacy you already use. When clinically appropriate.</p>
+      <div class="cta-row">
+        <a href="#" class="btn btn-dark" onclick="openElig(event)">Check if I qualify</a>
+        <p class="price-note"><b>$99/month</b> for your care. Cancel anytime.</p>
+      </div>
+      <ul class="ticks">
+        <li>Licensed Tennessee physician</li>
+        <li>Your pharmacy, no markups</li>
+        <li>FDA-approved brand medication only</li>
+      </ul>
+      <p class="fine">A prescription is written only if it's medically appropriate after your evaluation. If it isn't, your first month is refunded in full. Medication is paid to your pharmacy separately.</p>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <img class="hero-photo" src="/img/porch.webp" width="1000" height="1239" alt="">
+      <div class="float float-a"><span class="ic"><img src="/logo.svg" width="22" height="22" alt=""></span><span><b>Video visits</b>From anywhere in Tennessee</span></div>
+      <div class="float float-b"><span class="ic"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M4.5 10.5l3.5 3.5 7.5-8" fill="none" stroke="#B5182B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><b>Your pharmacy</b>at their price, never ours</span></div>
+    </div>
+  </div>
+</header>
+
+<section id="how" class="white">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">How it works</p>
+      <h2>Three steps. No runaround.</h2>
+    </div>
+    <ol class="steps">
+      <li class="step">
+        <div class="num">1</div>
+        <h3>Complete your medical intake</h3>
+        <p>Free, about ten minutes, in our secure patient portal: health history, medications, weight history, and the pharmacy you want to use.</p>
+      </li>
+      <li class="step">
+        <div class="num">2</div>
+        <h3>Join and meet Dr. Merrick</h3>
+        <p>Start your $99/month membership and we'll schedule your video visit. He reviews your history and decides with you whether treatment is appropriate.</p>
+      </li>
+      <li class="step">
+        <div class="num">3</div>
+        <h3>Fill at your pharmacy</h3>
+        <p>If you're treated, the prescription goes to the pharmacy you choose. Monthly check-ins cover progress, side effects, dose changes, and refills.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section id="ledger">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Pricing</p>
+      <h2>One membership. No hidden costs.</h2>
+      <p class="sub">We don't sell medication at all, so there's nothing bundled and nothing to hide.</p>
+    </div>
+    <div class="ledger" id="join">
+      <div class="mcard">
+        <div class="top"><h3>GLP Tennessee membership</h3><span class="badge">Cancel anytime</span></div>
+        <div class="amount">$99<small>/month</small></div>
+        <p class="per">No sign-up fee. No contract.</p>
+        <ul>
+          <li><b>Video evaluation</b> with Dr. Merrick</li>
+          <li><b>Your prescription</b>, sent to the pharmacy you choose, if treatment is medically appropriate</li>
+          <li><b>Monthly follow-ups</b> and dose adjustments based on how you're doing</li>
+          <li><b>Side-effect management</b> and messaging with the practice between visits</li>
+          <li><b>Full refund of your first month</b> if treatment isn't right for you</li>
+        </ul>
+        <a href="#" class="btn btn-light" onclick="openElig(event)">Check if I qualify</a>
+      </div>
+      <div class="pcard">
+        <h3>Paid to your pharmacy</h3>
+        <p class="tag">At their price. We add nothing.</p>
+        <ul>
+          <li><b>The medication itself.</b> Depending on your coverage, that may be an insurance copay or a cash price.</li>
+          <li><b>Any labs</b>, if needed, at your local lab's price. Many members already have recent labs that work fine.</li>
+        </ul>
+        <p class="note">A doctor should make money from doctoring, not from marking up your medicine. That's why the price can stay at $99.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="white" id="physician">
+  <div class="wrap doc-grid">
+    <div>
+      <img class="doc-photo" src="/dr-merrick.webp?v=2" width="480" height="600" alt="Dr. William B. Merrick, DO" loading="lazy">
+      <p class="doc-cap">William B. Merrick, DO. Internal medicine, McKenzie, Tennessee.</p>
+    </div>
+    <div>
+      <p class="eyebrow">Your doctor</p>
+      <h2>One doctor. Licensed here. Practicing here.</h2>
+      <p><b>William B. Merrick, DO</b> is a board-certified internal medicine physician with more than ten years of clinical experience. He practices hospital medicine in West Tennessee: the doctor you'd see if you were admitted, not a contractor in another state reading a questionnaire.</p>
+      <ul class="cred">
+        <li><b>Board-certified</b>Internal medicine, 10+ years of clinical and hospitalist experience</li>
+        <li><b>Licensed in Tennessee</b>Osteopathic Physician License No. 4267. NPI 1497231054.</li>
+        <li><b>Same doctor, every visit</b>No rotating provider pool</li>
+        <li><b>FDA-approved only</b>Brand medication only, never compounded copies</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="qualify">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Who qualifies</p>
+      <h2>The basics, before you spend a dollar.</h2>
+      <p class="sub">Prescription weight-loss medications are FDA-indicated for adults with a BMI of 30 or higher, or 27+ with a weight-related condition like high blood pressure, prediabetes, sleep apnea, or high cholesterol. The check takes about a minute and nothing you enter is saved.</p>
+    </div>
+    <ul class="qlist">
+      <li><b>Tennessee resident.</b> You'll need to be physically in Tennessee for visits.</li>
+      <li><b>18 or older</b></li>
+      <li><b>BMI 30+</b>, or 27+ with a weight-related health condition</li>
+      <li><b>Not pregnant</b>, breastfeeding, or planning pregnancy</li>
+      <li><b>No personal or family history</b> of medullary thyroid carcinoma or MEN 2</li>
+      <li><b>Full history reviewed.</b> Other conditions get an individual look, not an automatic no.</li>
+    </ul>
+    <p class="cta"><a href="#" class="btn btn-dark" onclick="openElig(event)">Check if I qualify</a></p>
+  </div>
+</section>
+
+<section class="faq white" id="faq">
+  <div class="wrap">
+    <div class="sec-head center">
+      <p class="eyebrow">FAQ</p>
+      <h2>Questions, answered.</h2>
+    </div>
+    <div class="faq-list">
+      <details>
+        <summary>Does the $99 include the medication?</summary>
+        <div class="a"><p>No, and that's on purpose. You buy the medication from your own pharmacy at their price, with zero markup from us. Dr. Merrick will help you find the most affordable legitimate route for your situation.</p></div>
+      </details>
+      <details>
+        <summary>Will my insurance cover any of this?</summary>
+        <div class="a"><p>The membership itself is cash-pay. The medication is different: if your plan covers it, your pharmacy bills your insurance like any other prescription, and we handle the prior-authorization paperwork as part of your membership.</p></div>
+      </details>
+      <details>
+        <summary>Is paying the membership a guarantee I'll get a prescription?</summary>
+        <div class="a"><p>No. Dr. Merrick only prescribes when it's medically appropriate. If after your evaluation treatment isn't right for you, he'll tell you straight and refund your first month in full.</p></div>
+      </details>
+      <details>
+        <summary>How do the visits work?</summary>
+        <div class="a"><p>By secure video, from anywhere in Tennessee. Your first visit is a real evaluation: history, goals, risks, and a plan. After that, monthly check-ins keep you on track. You can message the practice between visits through your secure patient portal.</p></div>
+      </details>
+      <details>
+        <summary>Can I cancel?</summary>
+        <div class="a"><p>Anytime, from your billing portal, no phone call required. Your membership runs through the end of the period you've paid for.</p></div>
+      </details>
+      <details>
+        <summary>Why Tennessee only?</summary>
+        <div class="a"><p>Because that's where Dr. Merrick is licensed and lives. Telehealth law requires your doctor to be licensed in the state where you are.</p></div>
+      </details>
+    </div>
+    <p class="faq-more">Want the full details? See <a href="/">our main site</a> or email <a href="mailto:care@glptennessee.com">care@glptennessee.com</a>.</p>
+  </div>
+</section>
+
+<section class="closer white">
+  <div class="wrap">
+    <div class="closer-card closer-photo">
+      <img class="mark" src="/logo.svg" alt="">
+      <div>
+        <h2>See if treatment is right for you.</h2>
+        <p>The check takes about a minute, and nothing you enter is saved. Tennessee residents 18+.</p>
+      </div>
+      <a href="#" class="btn btn-light" onclick="openElig(event)">Check if I qualify</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <div class="fbrand">
+          <img src="/logo.svg" width="26" height="26" alt="">
+          <span class="word">GLP Tennessee</span>
+        </div>
+        <p>GLP Tennessee is a service of William B. Merrick, DO, PLLC, a Tennessee professional limited liability company. Telehealth services are provided to patients located in Tennessee only.</p>
+        <p style="margin-top:14px">William B. Merrick, DO, PLLC<br>270 Sixteenth Fairway, McKenzie, TN 38201<br><a href="tel:+17314150724">(731) 415-0724</a> · <a href="mailto:care@glptennessee.com">care@glptennessee.com</a></p>
+      </div>
+      <div>
+        <div class="legal-links">
+          <a href="/terms">Terms of Use</a>
+          <a href="/privacy">Privacy Policy</a>
+          <a href="/consent">Telehealth Consent</a>
+          <a href="https://billing.stripe.com/p/login/4gM7sNehu4CUcef1PL7Zu01">Manage membership</a>
+        </div>
+        <p>William B. Merrick, DO — Osteopathic Physician, Tennessee License No. 4267, Tennessee Board of Osteopathic Examination. NPI 1497231054. Board-certified in internal medicine.</p>
+      </div>
+    </div>
+    <div class="disc">
+      <p>Membership fees cover medical services only. Prescriptions are issued solely when medically appropriate in the prescribing physician's independent clinical judgment; membership does not guarantee that any medication will be prescribed. Medication is dispensed by and purchased from the pharmacy of your choice; GLP Tennessee does not sell, dispense, or mark up medication. Individual results vary. Lifestyle photos are illustrative and use models, not patients.</p>
+      <p>This website provides general information and is not medical advice. If you are experiencing a medical emergency, call 911.</p>
+      <p>© 2026 William B. Merrick, DO, PLLC. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="mobile-cta">
+  <p><b>$99/month</b>Tennessee only</p>
+  <a href="#" class="btn btn-dark" onclick="openElig(event)">Check if I qualify</a>
+</div>
+
+<!-- ============ ELIGIBILITY MODAL ============ -->
+<div class="modal-back" id="eligBack" role="dialog" aria-modal="true" aria-labelledby="eligTitle">
+  <div class="modal">
+    <button class="close" aria-label="Close" onclick="closeElig()">×</button>
+    <h3 id="eligTitle">Quick eligibility check</h3>
+    <p class="mnote">Takes about a minute. Your answers aren't saved or sent anywhere — this just checks the basics. Next you'll complete your medical intake, then start your membership. The real medical evaluation happens at your video visit with Dr. Merrick.</p>
+
+    <div class="q">
+      <label class="ql">Are you a Tennessee resident, 18 or older?</label>
+      <div class="optrow" data-q="tn">
+        <button class="opt" data-v="yes">Yes</button>
+        <button class="opt" data-v="no">No</button>
+      </div>
+    </div>
+
+    <div class="q">
+      <label class="ql">Your height and weight</label>
+      <div class="bmirow">
+        <input type="number" id="ft" min="3" max="8" placeholder="ft" aria-label="Height feet">
+        <input type="number" id="inch" min="0" max="11" placeholder="in" aria-label="Height inches">
+        <span class="unit">height</span>
+        <input type="number" id="lbs" min="60" max="800" placeholder="lbs" aria-label="Weight in pounds">
+        <span class="unit">weight</span>
+      </div>
+      <p class="bmi-out" id="bmiOut"></p>
+    </div>
+
+    <div class="q" id="comorbQ" style="display:none">
+      <label class="ql">Do you have a weight-related condition — high blood pressure, prediabetes or type 2 diabetes, sleep apnea, high cholesterol, or fatty liver?</label>
+      <div class="optrow" data-q="comorb">
+        <button class="opt" data-v="yes">Yes</button>
+        <button class="opt" data-v="no">No</button>
+      </div>
+    </div>
+
+    <div class="q">
+      <label class="ql">Are you pregnant, breastfeeding, or planning pregnancy in the next few months?</label>
+      <div class="optrow" data-q="preg">
+        <button class="opt" data-v="no">No</button>
+        <button class="opt" data-v="yes">Yes</button>
+      </div>
+    </div>
+
+    <div class="q">
+      <label class="ql">Any personal or family history of medullary thyroid carcinoma or MEN 2?</label>
+      <div class="optrow" data-q="mtc">
+        <button class="opt" data-v="no">No</button>
+        <button class="opt" data-v="yes">Yes</button>
+        <button class="opt" data-v="unsure">Not sure</button>
+      </div>
+    </div>
+
+    <div class="verdict" id="verdict"></div>
+    <a class="btn btn-crimson" id="checkoutBtn" aria-disabled="true" href="https://glptennessee.akutehealth.com/forms/6ad624f0329a6097a0d5d8f6" target="_blank" rel="noopener" onclick="return startIntake(event)">Step 1: Start my medical intake</a>
+    <div id="payStep" class="pay-step" hidden>
+      <p class="pay-note"><b>Finished your intake?</b> Start your membership to book your video visit. Use the same email you used for the intake.</p>
+      <button class="btn btn-outline" id="payBtn" onclick="goCheckout()">Step 2: Continue to secure checkout — $99/month</button>
+    </div>
+    <p class="mnote" style="margin-top:14px;margin-bottom:0">The intake opens in a new tab in our secure, HIPAA-compliant patient portal. Payment is handled by Stripe. Full refund of your first month if Dr. Merrick determines treatment isn't appropriate for you.</p>
+  </div>
+</div>
+
+<script>
+/* =====================================================================
+   CONFIG — links set before launch:
+   1) STRIPE_PAYMENT_LINK: $99/mo subscription Payment Link
+      (Product: "GLP Tennessee Membership"). After payment, Stripe must
+      redirect to the live origin plus
+      /success?session_id={CHECKOUT_SESSION_ID}
+      (https://www.glptennessee.com/success?session_id={CHECKOUT_SESSION_ID}).
+      The success page asks /api/checkout-session
+      to confirm that session with STRIPE_SECRET_KEY before it reveals
+      the Akute intake and booking links.
+   2) Those Akute URLs live in lib/checkout-access.js, not in the page.
+   ===================================================================== */
+var STRIPE_PAYMENT_LINK = "https://buy.stripe.com/7sY00l8Xa7P61zBgKF7Zu03";
+
+var answers = { tn:null, comorb:null, preg:null, mtc:null };
+var bmi = null;
+
+function openElig(e){ if(e) e.preventDefault(); document.getElementById('eligBack').classList.add('open'); document.body.style.overflow='hidden'; }
+function closeElig(){ document.getElementById('eligBack').classList.remove('open'); document.body.style.overflow=''; }
+document.getElementById('eligBack').addEventListener('click', function(e){ if(e.target===this) closeElig(); });
+document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeElig(); });
+
+document.querySelectorAll('.optrow').forEach(function(row){
+  row.querySelectorAll('.opt').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      row.querySelectorAll('.opt').forEach(function(b){ b.classList.remove('sel'); });
+      btn.classList.add('sel');
+      answers[row.dataset.q] = btn.dataset.v;
+      evaluate();
+    });
+  });
+});
+
+['ft','inch','lbs'].forEach(function(id){
+  document.getElementById(id).addEventListener('input', function(){
+    var ft = parseFloat(document.getElementById('ft').value)||0;
+    var inch = parseFloat(document.getElementById('inch').value)||0;
+    var lbs = parseFloat(document.getElementById('lbs').value)||0;
+    var hin = ft*12+inch;
+    if(hin>=36 && lbs>=60){
+      bmi = 703*lbs/(hin*hin);
+      document.getElementById('bmiOut').textContent = 'Your BMI: ' + bmi.toFixed(1);
+    } else { bmi = null; document.getElementById('bmiOut').textContent=''; }
+    document.getElementById('comorbQ').style.display = (bmi!==null && bmi>=27 && bmi<30) ? 'block' : 'none';
+    evaluate();
+  });
+});
+
+function evaluate(){
+  var v = document.getElementById('verdict');
+  var btn = document.getElementById('checkoutBtn');
+  v.className = 'verdict'; btn.disabled = true; btn.setAttribute('aria-disabled','true'); document.getElementById('payStep').hidden = true;
+
+  if(answers.tn===null || bmi===null || answers.preg===null || answers.mtc===null) return;
+  if(bmi>=27 && bmi<30 && answers.comorb===null) return;
+
+  if(answers.tn==='no'){
+    show(v,'stop','Dr. Merrick is licensed in Tennessee, so for now this practice can only treat patients located in Tennessee. Sorry to turn you away — it\'s the law, and it\'s also the point.'); return;
+  }
+  if(answers.preg==='yes'){
+    show(v,'stop','Prescription weight-loss medications aren\'t used during pregnancy, breastfeeding, or while trying to conceive — please don\'t join yet. Talk with your OB about safe options, and we\'ll be here afterward.'); return;
+  }
+  if(answers.mtc==='yes'){
+    show(v,'stop','A personal or family history of medullary thyroid carcinoma or MEN 2 means these medications aren\'t appropriate for you — this is a hard contraindication, and taking your $99 wouldn\'t be right. Your primary care doctor can walk you through other options.'); return;
+  }
+  if(bmi<27){
+    show(v,'stop','Based on a BMI of ' + bmi.toFixed(1) + ', prescription weight-loss medication isn\'t FDA-indicated for you (the threshold is 30, or 27 with a weight-related condition) — and Dr. Merrick won\'t take $99 for a visit that can\'t end in treatment. If your situation changes, come back.'); return;
+  }
+  if(bmi>=27 && bmi<30 && answers.comorb==='no'){
+    show(v,'stop','At a BMI of ' + bmi.toFixed(1) + ' without a weight-related condition, prescription weight-loss medication isn\'t FDA-indicated — the threshold is 30, or 27 with a condition like high blood pressure or prediabetes. We\'d rather tell you that now than after you\'ve paid.'); return;
+  }
+  if(answers.mtc==='unsure'){
+    show(v,'talk','You look eligible on the basics. Since you\'re unsure about the thyroid history, Dr. Merrick will go through it carefully at your first visit before anything is prescribed — and if it turns out treatment isn\'t appropriate, your first month is refunded in full.');
+    enableIntake(btn); return;
+  }
+  show(v,'go','You meet the basic criteria. Next: complete your medical intake, then start your membership and book your video visit with Dr. Merrick.');
+  enableIntake(btn);
+}
+
+function enableIntake(btn){ btn.disabled = false; btn.removeAttribute('aria-disabled'); }
+function startIntake(e){
+  var btn = document.getElementById('checkoutBtn');
+  if(btn.getAttribute('aria-disabled')==='true'){ e.preventDefault(); return false; }
+  document.getElementById('payStep').hidden = false;
+  return true;
+}
+function show(v, kind, msg){ v.classList.add('show', kind); v.textContent = msg; }
+
+function goCheckout(){
+  if(STRIPE_PAYMENT_LINK){ window.location.href = STRIPE_PAYMENT_LINK; }
+  else { alert('Checkout opens here once the Stripe Payment Link is connected (see CONFIG at the top of the page script).'); }
+}
+</script>
+</body>
+</html>
